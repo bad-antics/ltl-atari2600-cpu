@@ -1,0 +1,15 @@
+// ltl-atari2600-cpu/main.ltl
+//
+// Atari 2600 6507 core with TIA skeleton.
+//
+// This is an early skeleton — contribution is welcome! See the
+// README for build instructions.
+
+import std::io
+import std::fmt
+
+pub fn main(args: [str]) -> Int {
+    io::println("ltl-atari2600-cpu v0.1.0")
+    io::println("Atari 2600 6507 core with TIA skeleton.")
+    0
+}
